@@ -51,7 +51,7 @@ const Footer = () => {
             <GithubIcon />
           </a>
           <a
-            href="https://ayushagarwal.info/"
+            href="https://www.ayushagarwal.online"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-600 hover:text-gray-900 transition-colors touch-target"

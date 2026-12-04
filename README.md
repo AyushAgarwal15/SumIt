@@ -74,4 +74,4 @@ SumIt is a modern web application that uses AI to transform lengthy articles int
 
 ## Contact
 
-Ayush Agarwal - [Portfolio](https://ayushagarwal.info/)
+Ayush Agarwal - [Portfolio](https://www.ayushagarwal.online)

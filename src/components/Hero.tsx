@@ -30,7 +30,7 @@ const Hero = () => {
         >
           <button
             type="button"
-            onClick={() => window.open("https://ayushagarwal.info/")}
+            onClick={() => window.open("https://www.ayushagarwal.online")}
             className="black_btn text-xs sm:text-sm md:text-base px-2 sm:px-3 md:px-4 py-1.5 sm:py-2 hover:scale-105 transition-transform"
           >
             Portfolio
