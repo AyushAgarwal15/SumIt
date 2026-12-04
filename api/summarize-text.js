@@ -5,6 +5,9 @@ const HOST = "article-extractor-and-summarizer.p.rapidapi.com";
 const getKey = () =>
   process.env.RAPIDAPI_KEY || process.env.VITE_RAPID_API_ARTICLE_KEY;
 
+// Summarizing a long article can take longer than the 10 second default.
+export const config = { maxDuration: 30 };
+
 export default async function handler(req, res) {
   if (req.method !== "POST") {
     res.setHeader("Allow", "POST");
